@@ -1,6 +1,7 @@
 # Dataset
 
-The marine organism image dataset is hosted on Google Drive. Use the link below to access the full dataset (same link is provided in the Data/Data_Link):
+The marine organism image dataset is hosted on Google Drive. Use the link below to access the full dataset. Same link is provided in the 
+`Data/Data_Link`
 
 **[MarineClassification Dataset] https://drive.google.com/drive/folders/1DsGjhxmTpTWYQNel9qXgjyxruBemKffS?usp=drive_link**
 
