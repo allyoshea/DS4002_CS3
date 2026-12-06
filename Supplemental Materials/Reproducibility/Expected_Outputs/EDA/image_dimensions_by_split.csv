@@ -1,0 +1,6 @@
+,Width,Width,Height,Height,Resolution,Resolution,Aspect Ratio,Aspect Ratio
+,mean,median,mean,median,mean,median,mean,median
+Split,,,,,,,,
+Test,462.35,500.0,387.32,375.0,174953.54,187500.0,1.27,1.33
+Train,464.37,500.0,385.15,375.0,175064.17,187500.0,1.28,1.33
+Validation,463.69,500.0,385.56,375.0,174791.17,187500.0,1.28,1.33
