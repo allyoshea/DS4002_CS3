@@ -5,6 +5,12 @@
 This repository contains the instructions for developing and running a MobileNetV2 CNN transfer-learning model and simple CNN model with images to classify unseen marine organism images. 
 
 ## Contents of the Repository
+### Hook and Rubric and Reproducbility Documents
+- The hook document describing the case study is located here: https://github.com/allyoshea/DS4002_CS3/blob/main/CS3_Hook.pdf 
+- The rubric, located here: https://github.com/allyoshea/DS4002_CS3/blob/main/CS3_Rubric.pdf describes the format, submission, and final deliverable requirements of this assignment.
+- The reproducibility instructions are located here: https://github.com/allyoshea/DS4002_CS3/tree/main/Supplemental%20Materials/Reproducibility  
+**All files should be consulted whilst completing the case study so that all requirements are achieved, and they are for your own help!**
+
 ### Software and Platform
 
 - **IDE**: Visual Studio Code (VS Code)
@@ -55,42 +61,6 @@ DS4002_CS3/
         │   └── class_names.json
         └── README.md
 ```
-**Folder and File Descriptions**
-
-- `data/` — Contains the link to the Google Drive image dataset used to train, validate, and test the marine organism classification models.
-    - `Data Link`: Provides access to the Google Drive image dataset, which contains images already split into training, validation, and test sets.
-    - `README.md`: Provides additional documentation and instructions for accessing and using the dataset.
-
-- `output/` — Contains figures generated during exploratory data analysis (EDA), model training, and model evaluation.
-    - `EDA plots/`: Contains visualizations of dataset characteristics, including image availability, aspect ratios, heights, and resolutions.
-       -  `01_observation_availability.png` - distribution of available image observations across organism categories
-       -  `02_original_image_aspect_ratios.png` - Distribution of original image aspect ratios.
-       -  `02_original_image_heights.png` -  Distribution of original image heights. 
-       -  `02_original_image_resolutions.png` - Distribution of original image resolutions
-  - `MobileNetV2/`: Contains visualizations evaluating MobileNetV2 performance, including misclassified images, F1 scores, confusion matrices, precision, and recall.
-      - `03_misclassified_images.png` - Examples of test images incorrectly classified by MobileNetV2.
-      - `04_f1_score_by_organism.png` - F1 scores for each marine organism category.
-      - `05_confusion_matrix_original.png` - Confusion matrix showing the model's original test predictions
-      - `06_precision_vs_recall.png` - Comparison of precision and recall across organism categories.
-      - `07_precision_by_organism.png` - Precision scores for each marine organism category.
-      - `08_confusion_matrix.png` - Confusion matrix showing the model's final test classification results
-  - `CNN/`: Contains visualizations of the baseline CNN model's training accuracy and confusion matrix.
-      - `09_cnn_accuracy.png` - Shows baseline CNN training and validation accuracy across epochs. 
-      - `10_cnn_confusion_matrix.png` - Displays the baseline CNN test set confusion matrix.
-    - `11_organism_precision_comparison.png`- Compares classification precision across organism categories for both models.
-    - `12_overall_accuracy_comparison.png`- Compares the overall test accuracy of both classification models.
-
-- `scripts/` — Contains the Jupyter notebooks used to prepare data, train, evaluate, and compare the marine organism classification models.
-    - `01_MobileNetV2.ipynb`: Implements the MobileNetV2 transfer learning model, including data preparation, model training, evaluation, and generation of performance visualizations.
-    - `02_BaselineModel.ipynb`: Implements a baseline convolutional neural network (CNN) for marine organism classification and evaluates its performance for comparison with MobileNetV2.
-
-- `README.md` — Provides an overview of the project, its organization, software requirements, dataset access instructions, and steps for reproducing the analysis.
-
-- `LICENSE` — Specifies the terms under which the project's code and other covered materials may be used, modified, and distributed.
-
-### Instructions for Reproducing the Results
-
-- See : https://github.com/allyoshea/DS4002_CS3/tree/main/Supplemental%20Materials/Reproducibility 
 
 ### High Level Project Workflow
 
