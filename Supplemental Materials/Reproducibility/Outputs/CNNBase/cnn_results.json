@@ -1,0 +1,9 @@
+{
+    "model": "Simple CNN trained from scratch",
+    "test_accuracy": 0.45222222805023193,
+    "test_loss": 1.5137871503829956,
+    "macro_f1": 0.4284447995311349,
+    "number_of_classes": 12,
+    "image_size": "224x224",
+    "batch_size": 32
+}

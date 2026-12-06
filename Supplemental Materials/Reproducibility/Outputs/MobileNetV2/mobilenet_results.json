@@ -1,0 +1,9 @@
+{
+    "model": "MobileNetV2 pretrained",
+    "test_accuracy": 0.8233333230018616,
+    "test_loss": 0.5489484071731567,
+    "macro_f1": 0.8218393679107624,
+    "number_of_classes": 12,
+    "image_size": "224x224",
+    "batch_size": 32
+}
