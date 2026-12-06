@@ -1,7 +1,7 @@
 # Marine Organism Classification 
+## A case study on classifying marine organisms (DS 4002)
 <img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/623b4f4c-923c-4331-84d8-e8439ceb3785" />
 
-## A case study on classifying marine organisms (DS 4002)
 This repository contains the instructions for developing and running a MobileNetV2 CNN transfer-learning model and simple CNN model with images to classify unseen marine organism images. 
 
 ## Contents of the Repository
