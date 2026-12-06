@@ -5,7 +5,7 @@
 This repository contains the instructions for developing and running a MobileNetV2 CNN transfer-learning model and simple CNN model with images to classify unseen marine organism images. 
 
 ## Contents of the Repository
-### Hook and Rubric and Reproducbility Documents
+### Hook, Rubric, and Reproducibility Documents
 - The hook document describing the case study is located here: https://github.com/allyoshea/DS4002_CS3/blob/main/CS3_Hook.pdf 
 - The rubric, located here: https://github.com/allyoshea/DS4002_CS3/blob/main/CS3_Rubric.pdf describes the format, submission, and final deliverable requirements of this assignment.
 - The reproducibility instructions are located here: https://github.com/allyoshea/DS4002_CS3/tree/main/Supplemental%20Materials/Reproducibility  
