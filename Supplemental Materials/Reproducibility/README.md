@@ -5,7 +5,7 @@
 2. Open the linked Google Drive folder containing the marine organism image dataset.
 3. Download the `MarineClassification` folder as a zip file. Unzip the file by double clicking it and store it in a convenient location on your laptop.
 
-#### Step 2: Open the Repo in VSCode or Your Favorite GUI
+#### Step 2: Open the Repo in VSCode
 
 1. Navigate to the GitHub repository and fork the repo
 2. On your forked repo click the green **Code** button. Copy the HTTPS URL:
@@ -100,7 +100,7 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 
 ### Step 6. Compare
 1. Compare your figures and tables to the figures and tables stored in `DS4002_CS3/Supplemental Materials/Reproducibility/Expected_Outputs`
-2. The folders are organized by EDA, MobileNetV2, CNN, Comparison and should align with the folders of your outputs.
+2. The folders are organized by EDA, MobileNetV2, CNN, Comparison and should align with the folders of your outputs. Further, the names of the outputs exactly match the names you should get after running the notebooks in your `DS4002_CS3/Outputs` folder. 
 
 ### Step 7. Evaluate Results
 1. Review the overall test accuracy of MobileNetV2 and the baseline CNN.
