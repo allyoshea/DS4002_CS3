@@ -78,7 +78,6 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
      ```bash
    python -m pip install numpy pandas matplotlib scikit-learn seaborn jupyter ipykernel pillow
    ```
-
    *Note: The `tensorflow-metal` package enables GPU acceleration on Macs with Apple Silicon.*
 
 7. In VS Code, open the Command Palette (`Cmd + Shift + P`), search for **Python: Select Interpreter**, and choose the Python interpreter located at `.venv/bin/python`.
