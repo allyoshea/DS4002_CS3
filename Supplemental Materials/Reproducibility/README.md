@@ -98,28 +98,13 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 3. Change the `DATA_DIR` to point directly to the local path to your downloaded your data to
 
 ### Step 6. Compare
-1. Compare your figures and tables to the figures and tables stored in ` 
+1. Compare your figures and tables to the figures and tables stored in `DS4002_CS3/Supplemental Materials/ Reproducibility/Expected_Outputs`
+2. The folders are organized by EDA, MobileNetV2, CNN, Comparison and should align with the folders of your outputs.
+
+### Step 7. Results 
+1. If the goal was to achieve 80% accuracy make a statement and insert it at the end of the code in a comment of whether or not the goal was met.
 
 
-The `scripts/` directory contains two Jupyter notebooks:
 
-- `01_MobileNetV2.ipynb`: Implements the MobileNetV2 transfer learning model.
-- `02_BaselineModel.ipynb`: Implements the baseline convolutional neural network (CNN) for comparison.
-
-For each notebook:
-
-1. Navigate to the `scripts/` directory in this GitHub repository.
-2. Open the `01_MobileNetV2.ipynb` file and select **Open in Colab** (or download the notebook and upload it directly to [Google Colab](https://colab.research.google.com/)).
-3. Connect your Google account and authorize Google Drive access when prompted.
-4. Update the Google Drive folder path in the notebook, if necessary, to point to your copied dataset.
-5. Run all notebook cells in order by selecting **Runtime → Run all**.
-
-Repeat these steps for the second notebook.
-
-#### Step 3: Generate and Review the Results
-
-Both notebooks train and evaluate their respective classification models using the same dataset. The notebooks generate visualizations and evaluation metrics to assess model performance, including accuracy, confusion matrices, precision, recall, and F1 scores.
-
-Generated figures and model results are automatically saved to the designated project folders in your Google Drive. The `output/` directory in this repository contains the figures generated for our final analysis and they should match the figures that are outputted into your google drive.
 
 The comparative visualizations evaluate MobileNetV2 performance against the baseline CNN using overall test accuracy and organism-level precision.
