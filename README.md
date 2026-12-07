@@ -89,7 +89,7 @@ Push changes in repo back to forked github repo
 
 ```
 
-**References**
+**References**  
 [1] X. Liu, Z. Jia, X. Hou, M. Fu, L. Ma, and Q. Sun, “Real-Time Marine Animal Images
 Classification by Embedded System Based on Mobilenet and Transfer Learning,” in
 OCEANS 2019 - Marseille, IEEE, June 2019, pp. 1–5. doi: 10.1109/oceanse.2019.8867190.\
