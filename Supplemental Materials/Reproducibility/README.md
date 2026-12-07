@@ -34,7 +34,7 @@
    cd DS4002_CS3
    ```
 
-7. Open the `DS4002_Project2` folder in Visual Studio Code or another compatible coding environment.
+7. Open the `DS4002_CS3` folder in Visual Studio Code or another compatible coding environment.
 
 #### Step 3. Set up Virtual Python Environment 
 
@@ -76,6 +76,9 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
    python -m pip install tensorflow==2.18.1 tensorflow-metal==1.2.0
    python -m pip install numpy pandas matplotlib scikit-learn seaborn jupyter ipykernel pillow
    ```
+     ```bash
+   python -m pip install numpy pandas matplotlib scikit-learn seaborn jupyter ipykernel pillow
+   ```
 
    *Note: The `tensorflow-metal` package enables GPU acceleration on Macs with Apple Silicon.*
 
@@ -91,20 +94,19 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 2. Change the `DATA_DIR` to point directly to the local path to your downloaded your data to
 3. Change the `BASE_DIR` to match the local path to your cloned github repo 
 
-### Step 5. Run the EDA notebook 
+### Step 5. Run the CNN notebook 
 
 1. Open the `02_CNN_Models.ipynb` notebook.
 2. Change `ORIGIN_DIR` to match the local path to your cloned github repo 
 3. Change the `DATA_DIR` to point directly to the local path to your downloaded your data to
 
 ### Step 6. Compare
-1. Compare your figures and tables to the figures and tables stored in `DS4002_CS3/Supplemental Materials/ Reproducibility/Expected_Outputs`
+1. Compare your figures and tables to the figures and tables stored in `DS4002_CS3/Supplemental Materials/Reproducibility/Expected_Outputs`
 2. The folders are organized by EDA, MobileNetV2, CNN, Comparison and should align with the folders of your outputs.
 
-### Step 7. Results 
-1. If the goal was to achieve 80% accuracy make a statement and insert it at the end of the code in a comment of whether or not the goal was met.
+### Step 7. Evaluate Results
+1. Review the overall test accuracy of MobileNetV2 and the baseline CNN.
+2. Determine whether MobileNetV2 achieved the target test accuracy of 80%.
+3. At the end of the notebook, add a code comment stating whether the 80% accuracy goal was achieved.
+4. Briefly reflect on how the two models performed relative to one another and which model performed better.
 
-
-
-
-The comparative visualizations evaluate MobileNetV2 performance against the baseline CNN using overall test accuracy and organism-level precision.
