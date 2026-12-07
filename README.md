@@ -24,12 +24,14 @@ This repository contains the instructions for developing and running a MobileNet
 #### Add-On Packages and Libraries
 
 The project uses the following Python packages:
+- TensorFlow 2.18.1
+- TensorFlow Metal 1.2.0
 - pandas 2.2.2
 - matplotlib 3.8.4
 - numpy 1.26.4
 - seaborn  0.13.2
-- tensorflow 2.21.0
 - scikit-learn 1.9.1
+- ipykernel 7.4.0
 - pillow 13.0.0
 See `requirements.txt` for the complete list of required packages.
  
