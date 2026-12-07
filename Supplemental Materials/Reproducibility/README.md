@@ -74,7 +74,6 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 
    ```bash
    python -m pip install tensorflow==2.18.1 tensorflow-metal==1.2.0
-   python -m pip install numpy pandas matplotlib scikit-learn seaborn jupyter ipykernel pillow
    ```
      ```bash
    python -m pip install numpy pandas matplotlib scikit-learn seaborn jupyter ipykernel pillow
