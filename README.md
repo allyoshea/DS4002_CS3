@@ -93,8 +93,7 @@ Push changes in repo back to forked github repo
 [1] X. Liu, Z. Jia, X. Hou, M. Fu, L. Ma, and Q. Sun, “Real-Time Marine Animal Images
 Classification by Embedded System Based on Mobilenet and Transfer Learning,” in
 OCEANS 2019 - Marseille, IEEE, June 2019, pp. 1–5. doi: 10.1109/oceanse.2019.8867190.\
-[2] “iNaturalist,” iNaturalist. Accessed: Nov. 04, 2026. [Online]. Available: https://www.inaturalist.org/\
-[3]“The biodiversity of coral reefs: a conversation with Professor Catherine McFadden,” KAUST. Accessed: Dec. 06, 2026. [Online]. Available: https://www.kaust.edu.sa/en/news/the-biodiversity-of-coral-reefs--a-conversation-with-professor-catherine-mcfadden\
+[2] “iNaturalist,” iNaturalist. Accessed: Nov. 04, 2026. [Online]. Available: https://www.inaturalist.org. [3]“The biodiversity of coral reefs: a conversation with Professor Catherine McFadden,” KAUST. Accessed: Dec. 06, 2026. [Online]. Available: https://www.kaust.edu.sa/en/news/the-biodiversity-of-coral-reefs--a-conversation-with-professor-catherine-mcfadden\
 [4] “Coral reef ecosystems | National Oceanic and Atmospheric Administration.” Accessed: Dec. 06, 2026. [Online]. Available: https://www.noaa.gov/education/resource-collections/marine-life/coral-reef-ecosystems
 
 
