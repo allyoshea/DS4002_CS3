@@ -12,7 +12,9 @@ The dataset is organized into three folders:
     MarineClassification/
     ├── train/
     ├── val/
-    └── test/
+    ├── test/
+    └── image_metadata.csv
+    
 
 Each folder contains images organized into the same 12 marine organism categories:
 
