@@ -41,6 +41,6 @@ Each folder contains images organized into the same 12 marine organism categorie
 
 ## Using the Dataset
 
-Click the link to the dataset and copy it into your own google drive t before running the project notebooks. Visit ______ (REPRODUCIBILITY) for clear instructions.
+Click the link to the dataset and download the `MarineClassification/` zip to your laptop before running the project notebooks. Visit https://github.com/allyoshea/DS4002_CS3/tree/main/Supplemental%20Materials/Reproducibility  for clear instructions.
 
 The dataset is not stored directly in this GitHub repository because of its size.
