@@ -9,9 +9,6 @@
 
 1. Navigate to the GitHub repository home page `https://github.com/allyoshea/DS4002_CS3` and fork the repo
 2. On your forked repo click the green **Code** button. Copy the HTTPS URL:
-   ```text
-   https://github.com/allyoshea/DS4002_CS3.git
-   ```
 
 3. Open the Terminal application on your computer.
 
@@ -24,7 +21,7 @@
 5. Clone the repository:
 
    ```bash
-   git clone https://github.com/allyoshea/DS4002_CS3.git
+   git clone *Forked Repo link*
    ```
 
 6. Navigate into the project folder and ensure the contents are there:
