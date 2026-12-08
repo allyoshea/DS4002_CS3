@@ -100,11 +100,13 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 
 ### Step 6. Compare
 1. Compare your figures and tables to the figures and tables stored in `DS4002_CS3/Supplemental Materials/Reproducibility/Expected_Outputs`
-2. The folders are organized by EDA, MobileNetV2, CNN, Comparison and should align with the folders of your outputs. Further, the names of the outputs exactly match the names you should get after running the notebooks in your `DS4002_CS3/Outputs` folder. 
+2. The folders and file names should align with the folders of your in your `DS4002_CS3/Outputs` folder that populate after running the model.
+3. NOTE: All EDA graphs should be identical. Model-specific results in the MobileNetV2, CNNBaseline, Model_Comparison_Figures folders, including accuracy metrics and evaluation plots, may vary slightly depending on training and model performance.
 
 ### Step 7. Evaluate Results
 1. Review the overall test accuracy of MobileNetV2 and the baseline CNN.
-2. Determine whether MobileNetV2 achieved the target test accuracy of 80%.
+2. Determine whether MobileNetV2 or the baseline CNN achieved the target test accuracy of 80%.
 3. At the end of the notebook, add a code comment stating whether the 80% accuracy goal was achieved.
 4. Briefly reflect on how the two models performed relative to one another and which model performed better.
+5. Add any additional references to the bottom of the references in the README.md if used. 
 
