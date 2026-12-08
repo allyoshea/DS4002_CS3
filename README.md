@@ -56,10 +56,10 @@ DS4002_CS3/
     ├── Real-time_Marine_Animal_Images_Classification_by_Embedded_System_Based_on_Mobilenet_and_Transfer_Learning.pdf
     └── Reproducibility
         ├── Expected_Outputs
-        │   ├── CNNBase
+        │   ├── CNNBaseline
         │   ├── EDA
         │   ├── MobileNetV2
-        │   ├── ModelComparison
+        │   ├── Model_Comparison_Figures
         │   └── class_names.json
         └── README.md
 ```
