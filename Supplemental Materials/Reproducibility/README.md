@@ -111,8 +111,8 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 ### Step 4. Run the EDA notebook 
 
 1. Open the `01_EDA.ipynb` notebook.
-2. Change the `DATA_DIR` to point directly to the local path to your downloaded your data to
-3. Change the `BASE_DIR` to match the local path to your cloned github repo 
+2. Update `DATA_DIR` to the local path of your downloaded `MarineClassification` folder
+4. Change the `BASE_DIR` to match the local path to your cloned github repo 
 
 ### Step 5. Run the CNN notebook 
 
@@ -130,5 +130,5 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 2. Determine whether MobileNetV2 or the baseline CNN achieved the target test accuracy of 80%.
 3. At the end of the notebook, add a code comment stating whether the 80% accuracy goal was achieved.
 4. Briefly reflect on how the two models performed relative to one another and which model performed better.
-5. Add any additional references to the bottom of the references in the README.md if used. 
+5. Add any additional references to the bottom of the references in the README.md for the overall repo if used. 
 
