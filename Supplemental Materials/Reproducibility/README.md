@@ -130,5 +130,10 @@ The project uses Python 3.12 and several Python libraries to run the notebooks. 
 2. Determine whether MobileNetV2 or the baseline CNN achieved the target test accuracy of 80%.
 3. At the end of the notebook, add a code comment stating whether the 80% accuracy goal was achieved.
 4. Briefly reflect on how the two models performed relative to one another and which model performed better.
-5. Add any additional references to the bottom of the references in the README.md for the overall repo if used. 
-
+5. Add any additional references to the bottom of the references in the README.md for the overall repo if used.
+### Step 8. Push changes to github 
+1. After reviewing results and adding any references to readme and adding whether or not the 80% goal was met in VSCode terminal write :
+   `git add .`
+   `git commit -m "run case study"`
+   `git push origin main`
+2. Now all of your changes will be in your forked github repo and you can submit the link to canvas. 
